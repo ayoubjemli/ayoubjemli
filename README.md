@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hallo, ich bin Ayoub 👋
 
-<!--
-**ayoubjemli/ayoubjemli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich suche zum Ausbildungsbeginn 2027 einen Ausbildungsplatz als **Fachinformatiker für Systemintegration** im Raum Mannheim oder Rhein-Main.
 
-Here are some ideas to get you started:
+**Praxis:** IT-Support mit GLPI, PC-Hardware, Installation von Windows und Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Grundlagen:** Netzwerke (Subnetting, DNS, DHCP), Active Directory in einer VirtualBox-Testumgebung
+
+**Webentwicklung:** HTML, CSS, JavaScript, Angular, Node.js, MongoDB
+
+**Sprachen:** Arabisch (Muttersprache), Englisch (C2), Französisch (B2), Deutsch (B1, B2-Kurs läuft)
+
+Hier finden Sie meine Webprojekte.
+
+📧 ayoubjemlipro@gmail.com
